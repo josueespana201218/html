@@ -1,0 +1,5 @@
+/* Estilos básicos */
+body{font-family:Segoe UI, Roboto, Arial, sans-serif;margin:24px;background:#f8f9fa;color:#212529}
+header h1{color:#0d6efd}
+button{background:#0d6efd;color:#fff;border:none;padding:8px 12px;border-radius:6px;cursor:pointer}
+button:hover{background:#0b5ed7}

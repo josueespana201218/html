@@ -1,0 +1,19 @@
+env/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+/*.log
+node_modules/
+.env# Ignore Python/Django artifacts (no venv here but safe)
+venv/
+env/
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
